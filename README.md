@@ -2,6 +2,10 @@
 
 一套给 Claude Code、Codex 等 AI 助手用的中文 Skill（技能）安装包，共 55 个技能，适用于 macOS。
 
+## 新电脑从零开始
+
+还没装 Antigravity、Claude、Codex、Orca 的，先看 [新 Mac 装机指南.md](新%20Mac%20装机指南.md)，一步步装好软件，最后一步就是装本技能包。
+
 ## 安装
 
 在本页面点绿色的「Code」按钮复制仓库地址，然后在终端运行：
