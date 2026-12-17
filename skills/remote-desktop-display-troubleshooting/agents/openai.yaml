@@ -1,0 +1,4 @@
+interface:
+  display_name: "远程桌面显示排查"
+  short_description: "复用向日葵远控排查流程，检查画面缩放、输入模式、桌面客户端与权限"
+  default_prompt: "使用 $remote-desktop-display-troubleshooting 排查远程桌面画面过大、裁切或输入不准确的问题，并验证结果。"

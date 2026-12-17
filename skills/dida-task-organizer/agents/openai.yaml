@@ -1,0 +1,4 @@
+interface:
+  display_name: "滴答清单任务整理"
+  short_description: "把自然语言待办核对数量、日期与目标清单后写入滴答清单并核验结果"
+  default_prompt: "请用 $dida-task-organizer 把我用自然语言列出的待办核对后写入指定的滴答清单。"
